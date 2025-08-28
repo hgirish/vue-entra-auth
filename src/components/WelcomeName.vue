@@ -1,5 +1,8 @@
 <template>
-  <div class="welcome-name"></div>
+  <div class="welcome-name">
+    <span v-if="!!name">Welcome, {{ name }}</span
+    >👱‍♂️
+  </div>
 </template>
 
 <script setup>

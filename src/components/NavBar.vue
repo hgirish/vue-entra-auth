@@ -21,6 +21,7 @@ import { useIsAuthenticated } from '@/composition-api/useIsAuthenticated'
 
 import SignInButton from './SignInButton.vue'
 import SignOutButton from './SignOutButton.vue'
+
 const isAuthenticated = useIsAuthenticated()
 </script>
 
