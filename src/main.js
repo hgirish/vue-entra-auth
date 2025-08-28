@@ -10,6 +10,8 @@ import { msalInstance } from './authConfig'
 import { EventType } from '@azure/msal-browser'
 import { msalPlugin } from './plugins/msalPlugin'
 
+await msalInstance.initialize()
+
 const navigationClient = new CustomNavigationClient(router)
 msalInstance.setNavigationClient(navigationClient)
 

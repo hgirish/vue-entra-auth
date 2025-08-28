@@ -2,8 +2,8 @@ import { LogLevel, PublicClientApplication } from '@azure/msal-browser'
 
 export const msalConfig = {
   auth: {
-    clientId: 'ENTER_YOUR_CLIENT_ID_HERE',
-    authority: 'https://login.microsoftonline.com/ENTER_YOUR_TENANT_ID_HERE',
+    clientId: import.meta.env.VITE_CLIENT_ID,
+    authority: `https://login.microsoftonline.com/${import.meta.env.VITE_TENANT_ID}`,
     redirectUri: '/', // Must be registered as a SPA redirectURI on your app registration
     postLogoutRedirectUri: '/', // Must be registered as a SPA redirectURI on your app registration
   },
